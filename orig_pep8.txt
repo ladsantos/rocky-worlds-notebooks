@@ -1,0 +1,100 @@
+orig_scripted.py:3:1: F401 'astroquery.mast.Mast' imported but unused
+orig_scripted.py:11:80: E501 line too long (83 > 79 characters)
+orig_scripted.py:16:40: E231 missing whitespace after ','
+orig_scripted.py:65:63: W291 trailing whitespace
+orig_scripted.py:95:80: E501 line too long (111 > 79 characters)
+orig_scripted.py:129:44: E261 at least two spaces before inline comment
+orig_scripted.py:130:80: E501 line too long (86 > 79 characters)
+orig_scripted.py:131:50: E261 at least two spaces before inline comment
+orig_scripted.py:132:80: E501 line too long (92 > 79 characters)
+orig_scripted.py:133:50: E261 at least two spaces before inline comment
+orig_scripted.py:134:15: E127 continuation line over-indented for visual indent
+orig_scripted.py:140:43: W291 trailing whitespace
+orig_scripted.py:150:19: E124 closing bracket does not match visual indentation
+orig_scripted.py:165:41: W291 trailing whitespace
+orig_scripted.py:166:42: W291 trailing whitespace
+orig_scripted.py:167:42: W291 trailing whitespace
+orig_scripted.py:175:41: W291 trailing whitespace
+orig_scripted.py:176:20: E127 continuation line over-indented for visual indent
+orig_scripted.py:176:53: W291 trailing whitespace
+orig_scripted.py:177:20: E127 continuation line over-indented for visual indent
+orig_scripted.py:177:53: W291 trailing whitespace
+orig_scripted.py:178:20: E127 continuation line over-indented for visual indent
+orig_scripted.py:179:41: W291 trailing whitespace
+orig_scripted.py:180:20: E127 continuation line over-indented for visual indent
+orig_scripted.py:180:53: W291 trailing whitespace
+orig_scripted.py:181:20: E127 continuation line over-indented for visual indent
+orig_scripted.py:181:53: W291 trailing whitespace
+orig_scripted.py:182:20: E127 continuation line over-indented for visual indent
+orig_scripted.py:194:80: E501 line too long (118 > 79 characters)
+orig_scripted.py:197:80: E501 line too long (118 > 79 characters)
+orig_scripted.py:218:41: W291 trailing whitespace
+orig_scripted.py:219:42: W291 trailing whitespace
+orig_scripted.py:220:42: W291 trailing whitespace
+orig_scripted.py:228:41: W291 trailing whitespace
+orig_scripted.py:229:20: E127 continuation line over-indented for visual indent
+orig_scripted.py:229:53: W291 trailing whitespace
+orig_scripted.py:230:20: E127 continuation line over-indented for visual indent
+orig_scripted.py:230:53: W291 trailing whitespace
+orig_scripted.py:231:20: E127 continuation line over-indented for visual indent
+orig_scripted.py:232:41: W291 trailing whitespace
+orig_scripted.py:233:20: E127 continuation line over-indented for visual indent
+orig_scripted.py:233:53: W291 trailing whitespace
+orig_scripted.py:234:20: E127 continuation line over-indented for visual indent
+orig_scripted.py:234:53: W291 trailing whitespace
+orig_scripted.py:235:20: E127 continuation line over-indented for visual indent
+orig_scripted.py:247:80: E501 line too long (118 > 79 characters)
+orig_scripted.py:250:80: E501 line too long (118 > 79 characters)
+orig_scripted.py:258:1: E265 block comment should start with '# '
+orig_scripted.py:259:23: E261 at least two spaces before inline comment
+orig_scripted.py:261:1: E265 block comment should start with '# '
+orig_scripted.py:262:80: E501 line too long (95 > 79 characters)
+orig_scripted.py:262:80: E231 missing whitespace after ','
+orig_scripted.py:263:72: E231 missing whitespace after ','
+orig_scripted.py:263:80: E501 line too long (87 > 79 characters)
+orig_scripted.py:281:24: E261 at least two spaces before inline comment
+orig_scripted.py:291:22: E231 missing whitespace after ','
+orig_scripted.py:295:80: E501 line too long (98 > 79 characters)
+orig_scripted.py:296:80: E501 line too long (110 > 79 characters)
+orig_scripted.py:301:80: E501 line too long (110 > 79 characters)
+orig_scripted.py:357:1: E302 expected 2 blank lines, found 1
+orig_scripted.py:357:80: E501 line too long (97 > 79 characters)
+orig_scripted.py:364:80: E501 line too long (145 > 79 characters)
+orig_scripted.py:365:80: E501 line too long (144 > 79 characters)
+orig_scripted.py:412:37: W291 trailing whitespace
+orig_scripted.py:413:36: W291 trailing whitespace
+orig_scripted.py:414:51: W291 trailing whitespace
+orig_scripted.py:415:65: W291 trailing whitespace
+orig_scripted.py:426:80: E501 line too long (112 > 79 characters)
+orig_scripted.py:429:80: E501 line too long (118 > 79 characters)
+orig_scripted.py:433:80: E501 line too long (115 > 79 characters)
+orig_scripted.py:435:80: E501 line too long (119 > 79 characters)
+orig_scripted.py:447:80: E501 line too long (81 > 79 characters)
+orig_scripted.py:453:80: E501 line too long (149 > 79 characters)
+orig_scripted.py:460:43: W291 trailing whitespace
+orig_scripted.py:470:19: E124 closing bracket does not match visual indentation
+orig_scripted.py:480:40: W291 trailing whitespace
+orig_scripted.py:481:49: W291 trailing whitespace
+orig_scripted.py:482:61: W291 trailing whitespace
+orig_scripted.py:483:34: W291 trailing whitespace
+orig_scripted.py:487:80: E501 line too long (80 > 79 characters)
+orig_scripted.py:488:80: E501 line too long (86 > 79 characters)
+orig_scripted.py:493:80: E501 line too long (118 > 79 characters)
+orig_scripted.py:499:80: E501 line too long (83 > 79 characters)
+orig_scripted.py:512:24: E261 at least two spaces before inline comment
+orig_scripted.py:515:80: E501 line too long (111 > 79 characters)
+orig_scripted.py:516:80: E501 line too long (110 > 79 characters)
+orig_scripted.py:518:80: E501 line too long (106 > 79 characters)
+orig_scripted.py:519:21: W291 trailing whitespace
+orig_scripted.py:520:23: W291 trailing whitespace
+orig_scripted.py:522:60: W291 trailing whitespace
+orig_scripted.py:524:40: W291 trailing whitespace
+orig_scripted.py:526:30: W291 trailing whitespace
+orig_scripted.py:529:47: W291 trailing whitespace
+orig_scripted.py:534:80: E501 line too long (113 > 79 characters)
+orig_scripted.py:535:80: E501 line too long (132 > 79 characters)
+orig_scripted.py:536:40: W291 trailing whitespace
+orig_scripted.py:537:49: W291 trailing whitespace
+orig_scripted.py:538:61: W291 trailing whitespace
+orig_scripted.py:539:34: W291 trailing whitespace
+orig_scripted.py:543:80: E501 line too long (118 > 79 characters)

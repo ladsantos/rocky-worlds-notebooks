@@ -29,6 +29,7 @@ jobs:
    with:
       execution-mode: 'pr'
       python-version: ${{ vars.PYTHON_VERSION || '3.12' }}
+      conda-environment: hstcal
    permissions:
      contents: write
 
