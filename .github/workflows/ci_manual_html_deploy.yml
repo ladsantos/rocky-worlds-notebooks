@@ -10,7 +10,6 @@ jobs:
       execution-mode: 'on-demand'
       trigger-event: 'html'
       python-version: ${{ vars.PYTHON_VERSION || '3.12' }}
-      conda-environment: hstcal
       enable-html-build: true
    permissions:
      contents: write
