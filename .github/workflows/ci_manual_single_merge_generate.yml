@@ -14,6 +14,7 @@ jobs:
       execution-mode: 'on-demand'
       trigger-event: 'all'
       python-version: ${{ vars.PYTHON_VERSION || '3.12' }}
+      conda-environment: hstcal
       single-notebook: ${{ github.event.inputs.filename }}
       enable-html-build: true
    secrets:
